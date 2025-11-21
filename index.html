@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Priti Surase — Student & Web Developer</title>
+  <meta name="description" content="Priti Surase — Web Development Student focusing on HTML, CSS, JavaScript, and React.">
+  <meta name="author" content="Priti Surase">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --accent:#0ea5a4; /* Teal accent */
+      --bg:#0b0f14; /* page background (dark) */
+      --card:#0f1720; /* card dark */
+      --muted:#94a3b8; /* muted text */
+      --glass: rgba(255,255,255,0.03);
+      --glass-2: rgba(255,255,255,0.05);
+    }
+    html,body{height:100%;}
+    body{font-family:'Outfit',system-ui,Segoe UI,Roboto,Arial; background:linear-gradient(180deg,var(--bg),#071019); color:#e6eef6; -webkit-font-smoothing:antialiased}
+
+    /* Subtle radial background */
+    body::before{content:'';position:fixed;inset:0;z-index:-2;background-image:radial-gradient(circle at 8% 18%, rgba(14,165,164,0.03), transparent 6%), radial-gradient(circle at 82% 82%, rgba(99,102,241,0.02), transparent 6%);} 
+
+    /* Glass */
+    .glass{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.04); backdrop-filter: blur(10px); border-radius:12px}
+    .glass-strong{background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0.12)); border:1px solid rgba(255,255,255,0.06);}
+
+    /* Avatar */
+    .avatar{width:220px;height:220px;object-fit:cover;border-radius:9999px;border:3px solid rgba(255,255,255,0.04);}
+    @media (max-width:768px){.avatar{width:130px;height:130px}}
+
+    /* Cards */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00)); border:1px solid rgba(255,255,255,0.03); border-radius:14px}
+
+    /* Focus */
+    a:focus,button:focus,input:focus,textarea:focus{outline:3px solid rgba(14,165,164,0.14);outline-offset:3px}
+
+    /* Animations */
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .68s cubic-bezier(.2,.9,.2,1), transform .68s cubic-bezier(.2,.9,.2,1)}
+    .reveal.in{opacity:1;transform:none}
+    .float-up{animation:floatUp 6s ease-in-out infinite alternate}
+    @keyframes floatUp{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+
+    /* SVG icon sizing */
+    .skill-icon{width:40px;height:40px}
+
+    .muted{color:var(--muted)}
+    .tag{font-size:.72rem;padding:.2rem .5rem;border-radius:8px;background:rgba(255,255,255,0.02);color:var(--muted)}
+
+    footer a{color:inherit}
+
+    /* small responsive tweaks */
+    main{padding-top:5.5rem}
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+  <!-- HEADER -->
+  <header id="main-header-wrapper" class="fixed top-4 left-0 right-0 z-40 px-4 glass shadow-lg">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-4 p-3">
+      <div class="flex items-center gap-3">
+        <div class="text-2xl font-extrabold" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="url(#g)"/><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4"></stop><stop offset="1" stop-color="#7c3aed"></stop></linearGradient></defs></svg>
+        </div>
+        <div>
+          <div class="text-sm font-semibold" id="site-owner">Priti Surase</div>
+          <div class="text-xs muted">Web Development Student</div>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm" aria-label="Primary Nav">
+        <a class="nav-link text-gray-300 hover:text-[var(--accent)] font-medium transition" href="#home">Home</a>
+        <a class="nav-link text-gray-300 hover:text-[var(--accent)] font-medium transition" href="#skills">Skills</a>
+        <a class="nav-link text-gray-300 hover:text-[var(--accent)] font-medium transition" href="#projects">Projects</a>
+        <a class="nav-link text-gray-300 hover:text-[var(--accent)] font-medium transition" href="#journey">Journey</a>
+        <a class="nav-link text-gray-300 hover:text-[var(--accent)] font-medium transition" href="#contact">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a aria-label="GitHub" href="https://github.com/priti-surase" target="_blank" rel="noopener noreferrer" class="text-xl muted hover:text-[var(--accent)] transition"><svg xmlns="http://www.w3.org/2000/svg" class="skill-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.8.5.9 5.4.9 11.6c0 4.8 3.1 8.8 7.4 10.2.5.1.7-.2.7-.5 0-.3 0-1.2 0-2.3-3 .7-3.6-1.5-3.6-1.5-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.6 1.1 1.6 1.1 1 .1.8 1.7 2.4 1.2.1-.9.4-1.5.8-1.8-2.4-.3-4.9-1.2-4.9-5.2 0-1.2.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 .9.9-.3 1.9-.5 2.9-.5 1 0 2 .2 2.9.5 2.1-1.2 3-.9 3-.9.6 1.5.2 2.6.1 2.9.7.7 1.1 1.6 1.1 2.8 0 4-2.5 4.9-4.9 5.2.4.3.8 1 .8 2.1 0 1.5 0 2.7 0 3.1 0 .3.2.6.8.5 4.3-1.4 7.4-5.4 7.4-10.2C23.1 5.4 18.2.5 12 .5z"/></svg></a>
+        <button id="menu-toggle" class="md:hidden glass p-2 rounded-lg" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="#06b6d4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 p-6">
+    <div class="max-w-sm mx-auto glass p-6 rounded-xl shadow-2xl">
+      <div class="flex justify-between items-center mb-4">
+        <div class="text-base font-bold">Navigation</div>
+        <button id="close-menu-toggle" class="p-2 rounded-md hover:bg-white/3 transition" aria-label="Close menu">✕</button>
+      </div>
+      <nav class="flex flex-col gap-2 mb-4">
+        <a class="mobile-nav-item p-3 text-gray-100 hover:bg-white/2 rounded-lg font-medium" href="#home">Home</a>
+        <a class="mobile-nav-item p-3 text-gray-100 hover:bg-white/2 rounded-lg font-medium" href="#skills">Skills</a>
+        <a class="mobile-nav-item p-3 text-gray-100 hover:bg-white/2 rounded-lg font-medium" href="#projects">Projects</a>
+        <a class="mobile-nav-item p-3 text-gray-100 hover:bg-white/2 rounded-lg font-medium" href="#journey">Journey</a>
+        <a class="mobile-nav-item p-3 text-gray-100 hover:bg-white/2 rounded-lg font-medium" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="max-w-6xl mx-auto px-4 py-8">
+
+    <!-- HERO -->
+    <section id="home" class="glass p-8 lg:p-12 grid lg:grid-cols-3 gap-8 items-center reveal" style="margin-top: 100px;">
+      <div class="lg:col-span-2">
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">Hello, I'm <span class="" style="color:var(--accent)">Priti Surase</span>.</h1>
+        <p class="mt-4 text-xl muted max-w-2xl">A <strong>dedicated Web Development Student</strong> crafting clean, user-first interfaces using modern front-end tools.</p>
+        <p class="mt-2 text-lg muted max-w-2xl">Open to internships and collaboration — building with <strong>HTML, Tailwind, JavaScript, and React</strong>.</p>
+
+        <div class="mt-8 flex gap-3 flex-wrap">
+          <a href="#contact" class="inline-flex items-center gap-2 bg-[var(--accent)] text-black px-6 py-3 rounded-full font-semibold shadow-lg hover:brightness-95 focus:ring-4 focus:ring-[rgba(14,165,164,0.16)]">Get In Touch <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="#062" + "b2b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+          <a id="download-resume" download class="inline-flex items-center gap-2 btn-secondary px-6 py-3 rounded-full border border-white/8 text-gray-200 hover:bg-white/3">Download CV
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 21H3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-4">
+          <div class="p-3 glass text-center card">
+            <div class="text-xs muted">Experience</div>
+            <div class="text-2xl font-bold" style="color:var(--accent)">1+ yr</div>
+          </div>
+          <div class="p-3 glass text-center card">
+            <div class="text-xs muted">Focus</div>
+            <div class="text-2xl font-bold" style="color:var(--accent)">Front-End</div>
+          </div>
+          <div class="p-3 glass text-center card">
+            <div class="text-xs muted">Key Tech</div>
+            <div class="text-2xl font-bold" style="color:var(--accent)">React</div>
+          </div>
+          <div class="p-3 glass text-center card">
+            <div class="text-xs muted">Status</div>
+            <div class="text-2xl font-bold" style="color:var(--accent)">Available</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="flex justify-center items-center">
+        <img src="image.png" alt="Priti Surase Profile Picture" class="avatar shadow-2xl ring-4 ring-[var(--accent)]/18 ring-offset-4 ring-offset-[var(--bg)] float-up" style="transition-delay: 0.6s;">
+      </aside>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="mt-10 glass p-8 shadow-md reveal">
+      <h2 class="text-3xl font-bold mb-6">⚙️ Tech Stack & Tools</h2>
+      <p class="muted mt-2">Core front-end and fundamental technologies I am proficient in.</p>
+      <div id="skills-grid" class="mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="mt-10 glass p-8 shadow-md reveal">
+      <div class="flex items-center justify-between">
+        <h2 class="text-3xl font-bold">✨ Featured Projects</h2>
+        <a href="https://github.com/priti-surase" target="_blank" rel="noopener noreferrer" class="text-sm text-[var(--accent)] hover:underline transition font-medium">See all on GitHub <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M14 3h7v7M21 3L10 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div id="projects-grid" class="mt-6 grid gap-6 md:grid-cols-2"></div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="mt-10 glass p-8 shadow-md reveal">
+      <h2 class="text-3xl font-bold">🗺️ Career Journey</h2>
+      <ol class="mt-8 border-l border-white/8 pl-6 space-y-8">
+        <li class="journey-item">
+          <div class="text-sm muted font-medium">2023 — Present</div>
+          <div class="text-xl font-semibold mt-1" style="color:var(--accent)">Web Development Student (Self-Directed)</div>
+          <p class="muted mt-1">Intensive focus on modern web standards, semantic HTML, responsive design, and React hooks.</p>
+        </li>
+        <li class="journey-item">
+          <div class="text-sm muted font-medium">2022 — 2023</div>
+          <div class="text-xl font-semibold mt-1">Web Basics & Design Introduction</div>
+          <p class="muted mt-1">Foundational learning in UX/UI and building responsive websites.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="mt-10 glass p-8 max-w-2xl mx-auto shadow-md reveal">
+      <h2 class="text-3xl font-bold text-center">👋 Let's Connect</h2>
+      <p class="muted text-center mt-3 text-lg">I'm actively looking for opportunities and exciting projects. Reach out via the form or email me directly:</p>
+      <p class="text-center mt-2 text-xl font-bold" style="color:var(--accent)"><a href="mailto:priti.surase@pro.dev" class="hover:underline">priti.surase@pro.dev</a></p>
+
+      <form id="contact-form" class="mt-8 grid gap-4" action="#" method="POST" onsubmit="submitContact(event)">
+        <input name="name" id="c-name" required placeholder="Your name" class="p-4 rounded-lg bg-transparent border border-white/6 focus:ring-4 focus:ring-[rgba(14,165,164,0.12)] text-gray-100 transition shadow-sm" />
+        <input name="email" id="c-email" required type="email" placeholder="Email" class="p-4 rounded-lg bg-transparent border border-white/6 focus:ring-4 focus:ring-[rgba(14,165,164,0.12)] text-gray-100 transition shadow-sm" />
+        <textarea id="c-message" name="message" rows="5" placeholder="Message" class="p-4 rounded-lg bg-transparent border border-white/6 focus:ring-4 focus:ring-[rgba(14,165,164,0.12)] text-gray-100 transition shadow-sm"></textarea>
+        <div class="flex gap-3 mt-2">
+          <button type="submit" class="w-full bg-[var(--accent)] px-6 py-3 rounded-lg font-semibold text-black hover:brightness-95 focus:ring-4 focus:ring-[rgba(14,165,164,0.12)]">Send Message</button>
+          <button type="reset" class="hidden sm:block px-6 py-3 rounded-lg border border-white/8 text-gray-200 hover:bg-white/3">Reset</button>
+        </div>
+        <div id="contact-msg" role="status" class="hidden mt-2 p-3 rounded-md text-sm"></div>
+      </form>
+    </section>
+
+    <footer class="mt-12 text-sm muted">
+      <div class="max-w-6xl mx-auto px-4 py-6 border-t border-white/6 grid grid-cols-2 md:flex md:flex-row justify-between gap-8">
+        <div>
+          <div class="font-bold text-lg text-gray-100 mb-1">Priti Surase</div>
+          <div class="text-xs muted">Building intuitive web experiences • HTML · CSS · JS</div>
+        </div>
+
+        <div>
+          <div class="font-bold text-gray-100 mb-2">Quick Links</div>
+          <nav class="flex flex-col gap-1">
+            <a href="#home" class="hover:text-[var(--accent)] transition">Home</a>
+            <a href="#skills" class="hover:text-[var(--accent)] transition">Skills</a>
+            <a href="#projects" class="hover:text-[var(--accent)] transition">Projects</a>
+          </nav>
+        </div>
+
+        <div class="col-span-2 md:col-span-1">
+          <div class="font-bold text-gray-100 mb-2">Connect</div>
+          <div class="flex gap-4 items-center text-lg">
+            <a aria-label="LinkedIn" href="https://linkedin.com/in/priti-surase" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent)] transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.2 8h4.6V24H.2zM8.4 8h4.41v2.2h.06c.61-1.16 2.1-2.4 4.33-2.4 4.63 0 5.48 3.05 5.48 7.02V24h-4.6v-6.5c0-1.55-.03-3.55-2.16-3.55-2.16 0-2.49 1.68-2.49 3.42V24H8.4z"/></svg></a>
+            <a aria-label="GitHub" href="https://github.com/priti-surase" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent)] transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.8.5.9 5.4.9 11.6c0 4.8 3.1 8.8 7.4 10.2.5.1.7-.2.7-.5 0-.3 0-1.2 0-2.3-3 .7-3.6-1.5-3.6-1.5-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.6 1.1 1.6 1.1 1 .1.8 1.7 2.4 1.2.1-.9.4-1.5.8-1.8-2.4-.3-4.9-1.2-4.9-5.2 0-1.2.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 .9.9-.3 1.9-.5 2.9-.5 1 0 2 .2 2.9.5 2.1-1.2 3-.9 3-.9.6 1.5.2 2.6.1 2.9.7.7 1.1 1.6 1.1 2.8 0 4-2.5 4.9-4.9 5.2.4.3.8 1 .8 2.1 0 1.5 0 2.7 0 3.1 0 .3.2.6.8.5 4.3-1.4 7.4-5.4 7.4-10.2C23.1 5.4 18.2.5 12 .5z"/></svg></a>
+            <a aria-label="Email" href="mailto:priti.surase@pro.dev" class="hover:text-[var(--accent)] transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2 4c-.55 0-1 .45-1 1v14c0 .55.45 1 1 1h20c.55 0 1-.45 1-1V5c0-.55-.45-1-1-1H2zm11 8l-9-6h18l-9 6z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center pt-4 pb-4 text-xs opacity-80">&copy; <span id="current-year"></span> Priti Surase. All rights reserved.</div>
+    </footer>
+  </main>
+
+  <script>
+    const el = id => document.getElementById(id);
+
+    const PROFILE = {
+      name: "Priti Surase",
+      title: "Web Development Student",
+      email: "priti.surase@pro.dev",
+      resume: "/Priti_Surase_Resume.pdf",
+      skills: [
+        { name: "HTML5", svg: `<svg class=\"skill-icon\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 3h16l-1.4 16.1L12 21 5.4 19.1 4 3z\" fill=\"#F16529\"/><path d=\"M12 17.9l4.1-1.1.3-3.3H12v4.4z\" fill=\"#fff\" opacity=\"0.06\"/></svg>` },
+        { name: "CSS3 / Tailwind", svg: `<svg class=\"skill-icon\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 3h16l-1.5 17L12 21 5.5 20 4 3z\" fill=\"#2965f1\"/><path d=\"M12 17.6l3.5-1 .3-3.3H12v4.3z\" fill=\"#fff\" opacity=\"0.06\"/></svg>` },
+        { name: "JavaScript (ES6+)", svg: `<svg class=\"skill-icon\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#f7df1e\"/><path d=\"M10 15l.8-1.2c.5.3.9.6 1.8.6 1 0 1.6-.5 1.6-1.3 0-.9-.7-1.2-1.4-1.7l-.5-.3c-.5-.3-.8-.5-.8-.9 0-.4.3-.7.8-.7.4 0 .7.1 1 .4l.6-.9c-.5-.4-1-1-2-1-1 0-1.7.6-1.7 1.4 0 .8.5 1.1 1.1 1.4l.5.3c.6.3 1 .5 1 .9 0 .5-.4.8-1 .8-.7 0-1.2-.3-1.8-.8z\" fill=\"#000\"/></svg>` },
+        { name: "React Basics", svg: `<svg class=\"skill-icon\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"12\" cy=\"12\" r=\"2\" fill=\"#61dafb\"/><path d=\"M12 2c-5.5 0-10 4.5-10 10s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z\" stroke=\"#61dafb\" stroke-width=\"0.8\"/><ellipse cx=\"12\" cy=\"12\" rx=\"10\" ry=\"4.167\" transform=\"rotate(30 12 12)\" stroke=\"#61dafb\" stroke-width=\"0.6\"/></svg>` },
+        { name: "Git & GitHub", svg: `<svg class=\"skill-icon\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 .5C5.8.5.9 5.4.9 11.6c0 4.8 3.1 8.8 7.4 10.2.5.1.7-.2.7-.5 0-.3 0-1.2 0-2.3-3 .7-3.6-1.5-3.6-1.5-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.6 1.1 1.6 1.1 1 .1.8 1.7 2.4 1.2.1-.9.4-1.5.8-1.8-2.4-.3-4.9-1.2-4.9-5.2 0-1.2.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 .9.9-.3 1.9-.5 2.9-.5 1 0 2 .2 2.9.5 2.1-1.2 3-.9 3-.9.6 1.5.2 2.6.1 2.9.7.7 1.1 1.6 1.1 2.8 0 4-2.5 4.9-4.9 5.2.4.3.8 1 .8 2.1 0 1.5 0 2.7 0 3.1 0 .3.2.6.8.5 4.3-1.4 7.4-5.4 7.4-10.2C23.1 5.4 18.2.5 12 .5z" fill=\"#fff\"/></svg>` },
+        { name: "Responsive Design", svg: `<svg class=\"skill-icon\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><path d=\"M7 20v2h10v-2\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/></svg>` },
+        { name: "Figma", svg: `<svg class=\"skill-icon\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2h-2v6h2V2z\" fill=\"#ff7262\"/><circle cx=\"14\" cy=\"5\" r=\"2.5\" fill=\"#f24e1e\"/><circle cx=\"10\" cy=\"12\" r=\"3\" fill=\"#a259ff\"/></svg>` },
+        { name: "VS Code", svg: `<svg class=\"skill-icon\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M2 4v16l7-4 7 4V4L9 8 2 4z\" fill=\"#007acc\"/></svg>` }
+      ],
+      projects: [
+        { title:"Portfolio v1 (Glassmorphism)", image: "https://placehold.co/600x340/0b1220/06b6d4?text=Portfolio+v1+Screen", desc:"A personal portfolio built from scratch using clean HTML/CSS/JS and Tailwind.", tags:["HTML","CSS","Tailwind","JS"], demo:"#", source:"#" },
+        { title:"Simple Quiz App", image: "https://placehold.co/600x340/0b1220/7c3aed?text=Quiz+App+Screen", desc:"A responsive quiz application built with vanilla JavaScript.", tags:["JavaScript","DOM","Responsive"], demo:"#", source:"#" }
+      ]
+    };
+
+    // DOM updates
+    document.getElementById('site-owner').textContent = PROFILE.name;
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+    document.getElementById('download-resume').href = PROFILE.resume;
+
+    // render skills
+    function renderSkills(){
+      const skillsGrid = document.getElementById('skills-grid');
+      skillsGrid.innerHTML = PROFILE.skills.map(s=>{
+        return `<div class=\"p-4 glass card flex flex-col items-center gap-3 text-center\">${s.svg}<div class=\"font-semibold\">${s.name}</div></div>`
+      }).join('');
+    }
+    renderSkills();
+
+    // render projects
+    const projectsGrid = document.getElementById('projects-grid');
+    projectsGrid.innerHTML = PROFILE.projects.map(p => {
+      const tags = (p.tags||[]).map(t => `<span class=\"tag mr-2\">${t}</span>`).join('');
+      return `<article class=\"p-5 glass glass-card-hover card\"><img src=\"${p.image}\" alt=\"Screenshot of ${p.title}\" class=\"rounded-lg mb-4 shadow-md aspect-video object-cover border border-white/6\"><h3 class=\"font-bold text-xl\">${p.title}</h3><p class=\"muted mt-2\">${p.desc}</p><div class=\"mt-4\">${tags}</div><div class=\"mt-4 flex gap-4\"><a class=\"text-[var(--accent)] text-base font-semibold hover:underline transition flex items-center gap-1\" href=\"${p.demo}\" target=\"_blank\" rel=\"noopener noreferrer\">Live Demo <svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M14 3h7v7M21 3L10 14\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a><a class=\"text-gray-300 text-base hover:underline transition flex items-center gap-1\" href=\"${p.source}\" target=\"_blank\" rel=\"noopener noreferrer\">Source Code <svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M9 19c-4.97 0-9-4.03-9-9s4.03-9 9-9 9 4.03 9 9-4.03 9-9 9z\"/></svg></a></div></article>`;
+    }).join('');
+
+    // Mobile menu logic
+    const mobileMenu = el('mobile-menu');
+    const menuToggle = el('menu-toggle');
+    const closeMenuToggle = el('close-menu-toggle');
+
+    function closeMenu(){
+      mobileMenu.classList.add('hidden');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.focus();
+    }
+    menuToggle.addEventListener('click', ()=>{
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuToggle.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+      if(!isHidden) closeMenuToggle.focus();
+    });
+    closeMenuToggle.addEventListener('click', closeMenu);
+    document.querySelectorAll('.mobile-nav-item').forEach(a=> a.addEventListener('click', ()=> setTimeout(closeMenu,120)));
+    document.addEventListener('keydown', e=>{ if(e.key==='Escape' && !mobileMenu.classList.contains('hidden')) closeMenu(); });
+
+    // Intersection observers for reveal
+    const animEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries, obs)=>{ entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); obs.unobserve(en.target); } }) }, {threshold:0.12});
+    animEls.forEach(n=> observer.observe(n));
+
+    // Contact form (simulated)
+    function submitContact(e){
+      e.preventDefault();
+      const name = el('c-name').value.trim();
+      const email = el('c-email').value.trim();
+      const msg = el('contact-msg');
+      if(!name || !email){ msg.className='mt-2 p-3 rounded-md bg-red-100 text-red-800'; msg.textContent='Please add your name and email.'; msg.classList.remove('hidden'); return; }
+      msg.className='mt-2 p-3 rounded-md bg-green-100 text-green-800'; msg.textContent='Thanks — message received (simulated).'; msg.classList.remove('hidden'); el('contact-form').reset(); setTimeout(()=> msg.classList.add('hidden'), 3800);
+    }
+    window.submitContact = submitContact;
+  </script>
+</body>
+</html>
